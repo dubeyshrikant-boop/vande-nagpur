@@ -1,5 +1,85 @@
 [
   {
+    "title_mr": "अन्न, नागरी पुरवठा व ग्राहक संरक्षण विभागातील जिल्हा पुरवठा अधिकारी/ अन्नधान्य वितरण अधिकारी, गट-अ (राजपत्रित) संवर्गात तात्पुरत्या स्वरुपात पदोन्नतीने  पदस्थापना  देण्याबाबत...",
+    "date": "18-12-2026",
+    "date_iso": "2026-12-18",
+    "year": 2026,
+    "month": 12,
+    "department": "अन्‍न, नागरी पुरवठा व ग्राहक संरक्षण विभाग",
+    "department_code": "Other",
+    "department_icon": "📄",
+    "department_en": "Other",
+    "doc_type": "GR",
+    "doc_type_mr": "शासन निर्णय",
+    "gr_number": "202612181933397806",
+    "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181933397806.pdf",
+    "source": "gr.maharashtra.gov.in",
+    "id": "MH-4003",
+    "is_today": false,
+    "is_this_week": true,
+    "is_this_month": true
+  },
+  {
+    "title_mr": "महाराष्ट्र एअरपोर्ट डेव्हलपमेंट कंपनी (लि.) यांचेकडील मौजा खापरी येथील जमिन हस्तांतरीत करण्याबाबत.",
+    "date": "18-12-2026",
+    "date_iso": "2026-12-18",
+    "year": 2026,
+    "month": 12,
+    "department": "गृहनिर्माण विभाग",
+    "department_code": "Home",
+    "department_icon": "🛡️",
+    "department_en": "Home",
+    "doc_type": "GR",
+    "doc_type_mr": "शासन निर्णय",
+    "gr_number": "202612181819439009",
+    "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181819439009.pdf",
+    "source": "gr.maharashtra.gov.in",
+    "id": "MH-4004",
+    "is_today": false,
+    "is_this_week": true,
+    "is_this_month": true
+  },
+  {
+    "title_mr": "उदगीर, जि.लातूर जिल्हयात उर्दू घर बांधण्यासाठी अंदाजपत्रकास   प्रशासकीय मान्यता प्रदान करणेबाबत.",
+    "date": "18-12-2026",
+    "date_iso": "2026-12-18",
+    "year": 2026,
+    "month": 12,
+    "department": "अल्पसंख्याक विकास विभाग",
+    "department_code": "Minority",
+    "department_icon": "🕌",
+    "department_en": "Minority",
+    "doc_type": "GR",
+    "doc_type_mr": "शासन निर्णय",
+    "gr_number": "202612181737360914",
+    "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181737360914.pdf",
+    "source": "gr.maharashtra.gov.in",
+    "id": "MH-4005",
+    "is_today": false,
+    "is_this_week": true,
+    "is_this_month": true
+  },
+  {
+    "title_mr": "वीर बाल दिवसाच्या अनुषंगाने राज्यातील सर्व शैक्षणिक संस्थांमध्ये दिनांक २१ डिसेंबर २०२६ ते 28 डिसेंबर २०२६ या कालावधीत वीर बाल दिवस सप्ताह आयोजित करण्याबाबत.",
+    "date": "18-12-2026",
+    "date_iso": "2026-12-18",
+    "year": 2026,
+    "month": 12,
+    "department": "अल्पसंख्याक विकास विभाग",
+    "department_code": "Minority",
+    "department_icon": "🕌",
+    "department_en": "Minority",
+    "doc_type": "GR",
+    "doc_type_mr": "शासन निर्णय",
+    "gr_number": "202612181843189614",
+    "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181843189614.pdf",
+    "source": "gr.maharashtra.gov.in",
+    "id": "MH-4006",
+    "is_today": false,
+    "is_this_week": true,
+    "is_this_month": true
+  },
+  {
     "title_mr": "विधानमंडळाच्या डिसेंबर, 2026 च्या अधिवेशनात सादर  केलेले सन 2026-2027 चे खर्चाचे पूरक विवरणपत्र.",
     "date": "18-12-2026",
     "date_iso": "2026-12-18",
@@ -15,7 +95,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181330390005.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3975",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -35,7 +115,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181056501308.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3976",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -55,7 +135,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181129589216.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3977",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -75,7 +155,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181131467816.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3978",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -95,7 +175,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181134225016.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3979",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -115,7 +195,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181135566216.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3980",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -135,7 +215,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181137194016.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3981",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -155,7 +235,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181139575516.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3982",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -175,7 +255,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181141203916.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3983",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -195,7 +275,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181142300416.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3984",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -215,7 +295,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181143399916.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3985",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -235,7 +315,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181144470416.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3986",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -255,7 +335,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181146301216.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3987",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -275,7 +355,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181147382316.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3988",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -295,7 +375,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181149011616.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3989",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -315,7 +395,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181150262516.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3990",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -335,7 +415,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181151416916.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3991",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -355,7 +435,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181152571316.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3992",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -375,7 +455,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181200367116.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3993",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -395,7 +475,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181202325616.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3994",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -415,7 +495,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181205323616.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3995",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -435,7 +515,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181207284716.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3996",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -455,7 +535,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181209582316.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3997",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -475,7 +555,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181212186116.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3998",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -495,7 +575,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181213375416.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-3999",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -515,7 +595,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181215011016.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-4000",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -535,7 +615,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181255081022.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-4001",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
@@ -555,7 +635,7 @@
     "pdf_url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612181157062057.pdf",
     "source": "gr.maharashtra.gov.in",
     "id": "MH-4002",
-    "is_today": true,
+    "is_today": false,
     "is_this_week": true,
     "is_this_month": true
   },
